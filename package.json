@@ -1,0 +1,26 @@
+{
+  "name": "martian-robots",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "node --test src/*.test.ts",
+    "test:coverage": "node --test --experimental-test-coverage src/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "lint": "oxlint src",
+    "lint:fix": "oxlint --fix src",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=24.12.0"
+  }
+}
